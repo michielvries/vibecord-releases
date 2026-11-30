@@ -1,0 +1,9 @@
+vibecord-release-statement-v1
+platform: windows
+version: 0.233.1
+file: VibeCord Setup 0.233.1.exe
+size: 165130518
+sha256: 766bff5eb6aaeea866b808818634d37c6d822786a8de08bb87550c224af698af
+sha512: 3d3dbc9e69f81f4a99d60ae16360bcb88ef95aed9534193c95c482ad4ec84458c81c871faec8afd9f7807fe8c6d36e435684656270ea01b3f8e7a30c9315575a
+update-feed-key: b6d55b58b7a18611
+signed-by: b6d55b58b7a18611
