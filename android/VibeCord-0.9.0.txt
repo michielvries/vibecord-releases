@@ -1,0 +1,8 @@
+vibecord-release-statement-v1
+platform: android
+version: 0.9.0
+file: VibeCord-0.9.0.apk
+size: 119078764
+sha256: 45264c11c5b68c115c46e0ce80fe959579ececaa2bbdc03da77992f97fe4f1db
+signing-certificate-sha256: 4526191c3a4bd072746ee35d4a23f8bb2503a6d187ef4448c5d076fcff99d55d
+signed-by: b6d55b58b7a18611
